@@ -1,0 +1,456 @@
+{
+  "kind": "reference-simulation-not-engine-result",
+  "note": "Seeded synthetic data; mechanics check only. Engine result.json must come from `bytex backtest` (see README).",
+  "seed": 20261217,
+  "bars": 6000,
+  "startPrice": 50000.0,
+  "currency": "USDT",
+  "startingBalance": 100000.0,
+  "endingBalance": 119335.03,
+  "netPnlUsdt": 19335.03,
+  "maxDrawdownUsdt": 1361.37,
+  "trades": 48,
+  "wins": 26,
+  "winRate": 0.5417,
+  "feeRate": 0.0005,
+  "slippageRate": 0.0002,
+  "exitReasons": {
+    "stop": 18,
+    "target": 19,
+    "time": 11
+  },
+  "tradeLog": [
+    {
+      "entryBar": 68,
+      "exitBar": 94,
+      "reason": "target",
+      "entry": 49479.25,
+      "exit": 49727.28,
+      "qty": 0.40421,
+      "pnlUsdt": 80.21
+    },
+    {
+      "entryBar": 199,
+      "exitBar": 203,
+      "reason": "stop",
+      "entry": 49906.38,
+      "exit": 49720.78,
+      "qty": 0.401072,
+      "pnlUsdt": -94.42
+    },
+    {
+      "entryBar": 329,
+      "exitBar": 377,
+      "reason": "time",
+      "entry": 41357.67,
+      "exit": 41633.82,
+      "qty": 0.483518,
+      "pnlUsdt": 113.46
+    },
+    {
+      "entryBar": 517,
+      "exitBar": 553,
+      "reason": "stop",
+      "entry": 41222.89,
+      "exit": 40376.61,
+      "qty": 0.485649,
+      "pnlUsdt": -430.81
+    },
+    {
+      "entryBar": 639,
+      "exitBar": 654,
+      "reason": "stop",
+      "entry": 39599.13,
+      "exit": 38617.47,
+      "qty": 0.503387,
+      "pnlUsdt": -513.84
+    },
+    {
+      "entryBar": 844,
+      "exitBar": 854,
+      "reason": "stop",
+      "entry": 29380.92,
+      "exit": 29297.39,
+      "qty": 0.674959,
+      "pnlUsdt": -76.18
+    },
+    {
+      "entryBar": 959,
+      "exitBar": 1003,
+      "reason": "target",
+      "entry": 29594.31,
+      "exit": 29777.83,
+      "qty": 0.669577,
+      "pnlUsdt": 103.0
+    },
+    {
+      "entryBar": 1076,
+      "exitBar": 1115,
+      "reason": "target",
+      "entry": 34141.26,
+      "exit": 36530.52,
+      "qty": 0.581006,
+      "pnlUsdt": 1367.64
+    },
+    {
+      "entryBar": 1116,
+      "exitBar": 1149,
+      "reason": "target",
+      "entry": 36590.99,
+      "exit": 38686.6,
+      "qty": 0.549584,
+      "pnlUsdt": 1131.03
+    },
+    {
+      "entryBar": 1182,
+      "exitBar": 1206,
+      "reason": "stop",
+      "entry": 40239.5,
+      "exit": 39280.71,
+      "qty": 0.505375,
+      "pnlUsdt": -504.64
+    },
+    {
+      "entryBar": 1538,
+      "exitBar": 1563,
+      "reason": "target",
+      "entry": 26999.94,
+      "exit": 28409.18,
+      "qty": 0.749449,
+      "pnlUsdt": 1035.4
+    },
+    {
+      "entryBar": 1591,
+      "exitBar": 1630,
+      "reason": "target",
+      "entry": 28150.21,
+      "exit": 28906.83,
+      "qty": 0.726182,
+      "pnlUsdt": 528.72
+    },
+    {
+      "entryBar": 1720,
+      "exitBar": 1739,
+      "reason": "stop",
+      "entry": 29503.2,
+      "exit": 28773.36,
+      "qty": 0.696464,
+      "pnlUsdt": -528.6
+    },
+    {
+      "entryBar": 2186,
+      "exitBar": 2234,
+      "reason": "time",
+      "entry": 19882.67,
+      "exit": 19887.08,
+      "qty": 1.028141,
+      "pnlUsdt": -15.91
+    },
+    {
+      "entryBar": 2269,
+      "exitBar": 2281,
+      "reason": "stop",
+      "entry": 19926.56,
+      "exit": 19859.54,
+      "qty": 1.025717,
+      "pnlUsdt": -89.14
+    },
+    {
+      "entryBar": 2416,
+      "exitBar": 2444,
+      "reason": "target",
+      "entry": 23413.99,
+      "exit": 24435.8,
+      "qty": 0.872179,
+      "pnlUsdt": 870.34
+    },
+    {
+      "entryBar": 2488,
+      "exitBar": 2536,
+      "reason": "time",
+      "entry": 26190.62,
+      "exit": 26429.18,
+      "qty": 0.78636,
+      "pnlUsdt": 166.91
+    },
+    {
+      "entryBar": 2600,
+      "exitBar": 2614,
+      "reason": "stop",
+      "entry": 25984.11,
+      "exit": 25978.92,
+      "qty": 0.793894,
+      "pnlUsdt": -24.75
+    },
+    {
+      "entryBar": 2637,
+      "exitBar": 2645,
+      "reason": "stop",
+      "entry": 25808.18,
+      "exit": 25327.98,
+      "qty": 0.799114,
+      "pnlUsdt": -404.17
+    },
+    {
+      "entryBar": 2664,
+      "exitBar": 2712,
+      "reason": "time",
+      "entry": 25535.08,
+      "exit": 25515.72,
+      "qty": 0.804495,
+      "pnlUsdt": -36.1
+    },
+    {
+      "entryBar": 2756,
+      "exitBar": 2784,
+      "reason": "target",
+      "entry": 25343.82,
+      "exit": 26300.31,
+      "qty": 0.810281,
+      "pnlUsdt": 754.1
+    },
+    {
+      "entryBar": 2837,
+      "exitBar": 2885,
+      "reason": "time",
+      "entry": 28689.67,
+      "exit": 30587.73,
+      "qty": 0.712663,
+      "pnlUsdt": 1331.56
+    },
+    {
+      "entryBar": 2928,
+      "exitBar": 2976,
+      "reason": "time",
+      "entry": 31179.78,
+      "exit": 31137.26,
+      "qty": 0.671998,
+      "pnlUsdt": -49.51
+    },
+    {
+      "entryBar": 3079,
+      "exitBar": 3111,
+      "reason": "stop",
+      "entry": 31108.44,
+      "exit": 30997.05,
+      "qty": 0.673221,
+      "pnlUsdt": -95.9
+    },
+    {
+      "entryBar": 3113,
+      "exitBar": 3128,
+      "reason": "stop",
+      "entry": 31044.79,
+      "exit": 30956.29,
+      "qty": 0.673984,
+      "pnlUsdt": -80.54
+    },
+    {
+      "entryBar": 3178,
+      "exitBar": 3220,
+      "reason": "target",
+      "entry": 30964.98,
+      "exit": 31186.78,
+      "qty": 0.675201,
+      "pnlUsdt": 128.77
+    },
+    {
+      "entryBar": 3451,
+      "exitBar": 3461,
+      "reason": "stop",
+      "entry": 31138.78,
+      "exit": 31132.55,
+      "qty": 0.672259,
+      "pnlUsdt": -25.12
+    },
+    {
+      "entryBar": 3615,
+      "exitBar": 3663,
+      "reason": "time",
+      "entry": 30641.77,
+      "exit": 31772.29,
+      "qty": 0.682999,
+      "pnlUsdt": 750.82
+    },
+    {
+      "entryBar": 3765,
+      "exitBar": 3795,
+      "reason": "target",
+      "entry": 36000.58,
+      "exit": 37918.79,
+      "qty": 0.585504,
+      "pnlUsdt": 1101.48
+    },
+    {
+      "entryBar": 3830,
+      "exitBar": 3878,
+      "reason": "time",
+      "entry": 40541.32,
+      "exit": 40109.01,
+      "qty": 0.525359,
+      "pnlUsdt": -248.3
+    },
+    {
+      "entryBar": 3949,
+      "exitBar": 3970,
+      "reason": "stop",
+      "entry": 37315.29,
+      "exit": 37307.83,
+      "qty": 0.569448,
+      "pnlUsdt": -25.5
+    },
+    {
+      "entryBar": 3997,
+      "exitBar": 4020,
+      "reason": "stop",
+      "entry": 37275.71,
+      "exit": 37154.28,
+      "qty": 0.569915,
+      "pnlUsdt": -90.41
+    },
+    {
+      "entryBar": 4180,
+      "exitBar": 4208,
+      "reason": "target",
+      "entry": 39225.33,
+      "exit": 41115.23,
+      "qty": 0.541128,
+      "pnlUsdt": 1000.94
+    },
+    {
+      "entryBar": 4222,
+      "exitBar": 4246,
+      "reason": "target",
+      "entry": 41570.54,
+      "exit": 43495.19,
+      "qty": 0.515416,
+      "pnlUsdt": 970.07
+    },
+    {
+      "entryBar": 4313,
+      "exitBar": 4361,
+      "reason": "time",
+      "entry": 45366.12,
+      "exit": 46638.25,
+      "qty": 0.47657,
+      "pnlUsdt": 584.34
+    },
+    {
+      "entryBar": 4405,
+      "exitBar": 4428,
+      "reason": "target",
+      "entry": 45574.93,
+      "exit": 47818.21,
+      "qty": 0.476951,
+      "pnlUsdt": 1047.67
+    },
+    {
+      "entryBar": 4438,
+      "exitBar": 4466,
+      "reason": "target",
+      "entry": 48280.34,
+      "exit": 50765.9,
+      "qty": 0.454564,
+      "pnlUsdt": 1107.34
+    },
+    {
+      "entryBar": 4497,
+      "exitBar": 4528,
+      "reason": "target",
+      "entry": 53587.02,
+      "exit": 57363.58,
+      "qty": 0.413682,
+      "pnlUsdt": 1539.34
+    },
+    {
+      "entryBar": 4558,
+      "exitBar": 4606,
+      "reason": "time",
+      "entry": 60681.0,
+      "exit": 63562.54,
+      "qty": 0.334222,
+      "pnlUsdt": 942.31
+    },
+    {
+      "entryBar": 4679,
+      "exitBar": 4713,
+      "reason": "stop",
+      "entry": 65342.43,
+      "exit": 65329.36,
+      "qty": 0.346855,
+      "pnlUsdt": -27.19
+    },
+    {
+      "entryBar": 5180,
+      "exitBar": 5221,
+      "reason": "target",
+      "entry": 59841.39,
+      "exit": 63035.86,
+      "qty": 0.378649,
+      "pnlUsdt": 1186.32
+    },
+    {
+      "entryBar": 5292,
+      "exitBar": 5340,
+      "reason": "time",
+      "entry": 71930.11,
+      "exit": 73895.97,
+      "qty": 0.314694,
+      "pnlUsdt": 595.7
+    },
+    {
+      "entryBar": 5390,
+      "exitBar": 5403,
+      "reason": "stop",
+      "entry": 74145.37,
+      "exit": 73891.44,
+      "qty": 0.310408,
+      "pnlUsdt": -101.8
+    },
+    {
+      "entryBar": 5544,
+      "exitBar": 5564,
+      "reason": "stop",
+      "entry": 73788.26,
+      "exit": 73548.41,
+      "qty": 0.311634,
+      "pnlUsdt": -97.7
+    },
+    {
+      "entryBar": 5664,
+      "exitBar": 5677,
+      "reason": "stop",
+      "entry": 73413.96,
+      "exit": 73399.28,
+      "qty": 0.312957,
+      "pnlUsdt": -27.57
+    },
+    {
+      "entryBar": 5745,
+      "exitBar": 5789,
+      "reason": "target",
+      "entry": 83279.76,
+      "exit": 89063.19,
+      "qty": 0.275816,
+      "pnlUsdt": 1571.39
+    },
+    {
+      "entryBar": 5855,
+      "exitBar": 5900,
+      "reason": "target",
+      "entry": 99511.77,
+      "exit": 106396.13,
+      "qty": 0.233984,
+      "pnlUsdt": 1586.74
+    },
+    {
+      "entryBar": 5920,
+      "exitBar": 5950,
+      "reason": "target",
+      "entry": 109509.53,
+      "exit": 115781.83,
+      "qty": 0.21552,
+      "pnlUsdt": 1327.53
+    }
+  ]
+}
